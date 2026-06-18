@@ -306,3 +306,7 @@ qaztermBench/
 | Retry with backoff | `@celery_app.task(max_retries=3, default_retry_delay=10)` |
 | Graceful final failure | `tasks.py` — counts failed terms so job reaches `done` |
 | OpenAI-compatible LLM API | `tasks.py` → `POST /v1/chat/completions` |
+
+## Installation
+1. tutorial:https://medium.com/@alexagriffith/running-vllm-hello-world-on-a-mac-9ea03fba7ec6
+2. vllm:https://vllm.ai/
