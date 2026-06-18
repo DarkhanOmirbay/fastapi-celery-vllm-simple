@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+asyncpg
+psycopg2-binary
+httpx
+python-dotenv
